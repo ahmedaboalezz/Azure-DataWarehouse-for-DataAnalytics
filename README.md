@@ -1,14 +1,11 @@
 # Azure Data Warehouse Pipeline: Bike Share Analytics Project
-
-This project demonstrates the complete pipeline of designing and building a modern cloud-based data warehouse using Azure services. It includes data ingestion from PostgreSQL, transformation via SQL, and loading into a star schema structure on Azure Synapse Analytics.
-
+This project showcases an end-to-end workflow for designing and implementing a modern cloud data warehouse using Azure services. It covers ingesting data from PostgreSQL, performing transformations with SQL, and loading the data into a star schema model within Azure Synapse Analytics
 ---
 
 ##  Project Overview
 
 ### Business Case
-A bike share company wants to analyze ride, payment, and station data for better customer insight and operations. This pipeline ingests operational data and transforms it into a star schema to support reporting and business intelligence.
-
+A bike-sharing company aims to improve customer insights and operational efficiency by analyzing ride, payment, and station data. This data pipeline extracts operational data, processes and transforms it, and loads it into a star schema structure to enable effective reporting and business intelligence.
 ---
 
 ##  Technologies Used
