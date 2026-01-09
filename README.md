@@ -88,9 +88,9 @@ By the end of this project, you'll have:
 
 ##  Author
 
-**AbdUllah Samir**  
+**Ahmed Eid**  
 
-   AI        |   Data Engineer
+    Data Engineer
 
 ---
 
